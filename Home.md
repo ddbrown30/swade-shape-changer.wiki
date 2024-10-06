@@ -1,1 +1,1 @@
-[[Link Text|WikiPage]]
+[[Shape Change Powers|Shape-Change-Powers]]
