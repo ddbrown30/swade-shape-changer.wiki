@@ -16,15 +16,15 @@ Clicking on the icon for an entry will open the sheet for that actor. This will 
 
 Clicking the trash icon will delete the shape from the list.
 
-<img src="./shapes_list.webp" width="500">
+<img src="https://github.com/ddbrown30/swade-shape-changer/blob/main/shapes_list.webp" width="500">
 
 #### Change Shape Macro
 
 To trigger a shape change, select the token that you wish to use shape change from. You can optionally select one or more targets (shortcut T by default). If no targets are selected, it will default to targetting the source token. Next click the Change Shape macro (found in the macro compendium for this module) which will display the options dialog. This can be done either by a GM or a trusted player.
 
 <div>
-    <img align=top src="./shape_change_dialog.webp"/>
-    <img align=top src="./polymorph_dialog.webp"/>
+    <img align=top src="https://github.com/ddbrown30/swade-shape-changer/blob/main/shape_change_dialog.webp"/>
+    <img align=top src="https://github.com/ddbrown30/swade-shape-changer/blob/main/polymorph_dialog.webp"/>
 <div>
 <p>
 
@@ -43,16 +43,16 @@ To revert back to the original shape, select the transformed token and execute t
 
 Here is an example to illustrate how everything should work. We start with these two characters. The character Proclus is going to turn into a dragon.
 
-<img src="./example_actors.webp" width="1000">
+<img src="https://github.com/ddbrown30/swade-shape-changer/blob/main/example_actors.webp" width="1000">
 
 <br><br>Here's what Proclus looks like on the map before the change.
 
-<img src="./example_before.webp" width="500">
+<img src="https://github.com/ddbrown30/swade-shape-changer/blob/main/example_before.webp" width="500">
 
 <br><br>Here's what the GM's view will look like after. On the player views, Proclus will not be visible.
 
-<img src="./example_after.webp" width="500">
+<img src="https://github.com/ddbrown30/swade-shape-changer/blob/main/example_after.webp" width="500">
 
 <br><br>And finally, here's what the new token's character sheet looks like. You can access this sheet by double clicking on the new token.
 
-<img src="./example_after_sheet.webp" width="500">
+<img src="https://github.com/ddbrown30/swade-shape-changer/blob/main/example_after_sheet.webp" width="500">
