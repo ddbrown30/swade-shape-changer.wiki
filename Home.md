@@ -1,2 +1,2 @@
-[[Shape Change Powers|Shape-Change-Powers]]
-[[Werewolf|Werewolf]]
+* [[Shape Change Powers|Shape-Change-Powers]]
+* [[Werewolf|Werewolf]]
