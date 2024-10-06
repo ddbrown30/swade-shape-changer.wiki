@@ -4,8 +4,6 @@
 > [!TIP]
 > If you have the [SUCC module](https://foundryvtt.com/packages/succ) installed with shape change enabled in the Default Conditions settings, the condition will be automatically added and removed when executing shape changes.
 
-## Usage
-
 In order to use the shape change functionality, the actor you want to transform must have the *shape change*, *polymorph*, or *monstrous shape change* power and shapes must be added to the power. From there, it's as simple as selecting the token and executing the Shape Change macro.
 
 #### The Shapes List
