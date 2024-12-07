@@ -26,8 +26,8 @@ To trigger a shape change, select the token that you wish to use shape change fr
 <div>
 <p>
 
-* Target Shape is the shape that you want the target(s) to transform into. This is populated by the list of shapes in the shape change power of the selected token.
-* Target Token (if shown) allows you to select which token you wish to target. This option only appears if more than one token is targeted.
+* Target Shape is the shape that you want the target(s) to transform into. This is populated by the list of shapes in the shape change power of the selected token. It also supports dragging and dropping an actor directly to the dialog.
+* Target Token (if shown) allows you to select which token you wish to target. This option only appears if a token is targeted.
 * Change Type contains a choice of either Shape Change or Polymorph. The only difference between the two is that Shape Change will also increase the Strength and Vigor of the new token on a raise.
 * If Set Animal Smarts is checked, the new token will have their Smarts marked as Animal. This option will only appear when Polymorph is selected.
 * If Long Duration is checked, the shape change condition will have a duration of 100 rounds (which might as well be infinite). This option will only appear if SUCC support is enabled.
