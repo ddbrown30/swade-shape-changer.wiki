@@ -5,7 +5,7 @@
 > If you have the [SUCC module](https://foundryvtt.com/packages/succ) installed with shape change enabled in the Default Conditions settings, the condition will be automatically added and removed when executing shape changes.
 
 > [!TIP]
-> If you have the [Actor Browser](https://foundryvtt.com/packages/actor-browser) module enabled, you will be able to use it to select an target shape when executing the Shape Change macro.
+> If you have the [Actor Browser](https://foundryvtt.com/packages/actor-browser) module enabled, you will be able to use it to select a target shape when executing the Shape Change macro.
 
 > [!TIP]
 > If you have the [Transient Compendium Actor Library](https://foundryvtt.com/packages/tcal) module enabled, you will be able to use compendium actors directly without needing to first import them into the world. This applies both to adding them to the Shapes tab in the shape change power as well as when dragging and dropping or using the Actor Browser when executing the Shape Change macro.
