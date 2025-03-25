@@ -4,7 +4,13 @@
 > [!TIP]
 > If you have the [SUCC module](https://foundryvtt.com/packages/succ) installed with shape change enabled in the Default Conditions settings, the condition will be automatically added and removed when executing shape changes.
 
-In order to use the shape change functionality, the actor you want to transform must have the *shape change*, *polymorph*, or *monstrous shape change* power and shapes must be added to the power. From there, it's as simple as selecting the token and executing the Shape Change macro.
+> [!TIP]
+> If you have the [Actor Browser](https://foundryvtt.com/packages/actor-browser) module enabled, you will be able to use it to select an target shape when executing the Shape Change macro.
+
+> [!TIP]
+> If you have the [Transient Compendium Actor Library](https://foundryvtt.com/packages/tcal) module enabled, you will be able to use compendium actors directly without needing to first import them into the world. This applies both to adding them to the Shapes tab in the shape change power as well as when dragging and dropping or using the Actor Browser when executing the Shape Change macro.
+
+If you are not using Transient Compendium Actor Library, in order to use the shape change functionality, the actor you want to transform must have the *shape change*, *polymorph*, or *monstrous shape change* power and shapes must be added to the power. From there, it's as simple as selecting the token and executing the Shape Change macro.
 
 #### The Shapes List
 
@@ -18,7 +24,7 @@ Clicking the trash icon will delete the shape from the list.
 
 #### Change Shape Macro
 
-To trigger a shape change, select the token that you wish to use shape change from. You can optionally select one or more targets (shortcut T by default). If no targets are selected, it will default to targetting the source token. Next click the Change Shape macro (found in the macro compendium for this module) which will display the options dialog. This can be done either by a GM or a trusted player.
+To trigger a shape change, select the token that you wish to use shape change from. You can optionally select one or more targets (shortcut T by default). If no targets are selected, it will default to targeting the source token. Next click the Change Shape macro (found in the macro compendium for this module) which will display the options dialog. This can be done either by a GM or a trusted player.
 
 <div>
     <img align=top src="https://github.com/ddbrown30/swade-shape-changer/blob/main/shape_change_dialog.webp"/>
